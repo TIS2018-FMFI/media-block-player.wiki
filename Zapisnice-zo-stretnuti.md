@@ -1,5 +1,7 @@
 ## 14.10.2018
 
+_**pritomni:**_ vsetci
+
 _**stretnutie:**_
 Potrebujeme spisat zapisnicu zo spolocneho stretnutia so zadavatelom a na zaklade neho zoznam poziadaviek, teda co vsetko ma aplikacia vediet robit. Dalej sme sa dohodli na tom ze idealne bude ked spravime aplikacie online pomocou webovych technologii, pretoze zadavatel by chcel do buducna aby to bolo online na webe a plus mal k tomu dostupnu aj online kniznicu medii, do ktorej by ktokolvek mohol pridavat nim vytvorene media z nasej aplikacie. Teda budeme potrebovat nejaky JS framework pre pracu s audiom, aby sa hudba dala prehravat, zastavit a pretacat. Musime spisat katalog poziadaviek a idealne pozriet ake technologie chceme pouzit pre online kniznicu.
 
@@ -16,6 +18,8 @@ _**praca na dalsi tyzden:**_
 ***
 
 ## 21.10.2018
+_**pritomni:**_ vsetci
+
 _**od minula:**_
 ### Jakub
 * napisal som zadavatelovi ohladom otazok z minula, teda ako presne si aplikaciu predstavuje na zaklade nasich moznosti a odpoved som dal na github
