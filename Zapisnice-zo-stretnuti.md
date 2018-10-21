@@ -2,6 +2,17 @@
 
 _**pritomni:**_ vsetci
 
+_**od minula:**_
+Rozdelenie uloh, kto bude na com pracovat a kto bude mat co na starost.
+### Jakub
+* vytvaranie medii
+### Andras
+* prehravanie medii
+### Brano
+* vyber medii a nastavanie pre ne
+### Martin
+* online kniznica
+
 _**stretnutie:**_
 Potrebujeme spisat zapisnicu zo spolocneho stretnutia so zadavatelom a na zaklade neho zoznam poziadaviek, teda co vsetko ma aplikacia vediet robit. Dalej sme sa dohodli na tom ze idealne bude ked spravime aplikacie online pomocou webovych technologii, pretoze zadavatel by chcel do buducna aby to bolo online na webe a plus mal k tomu dostupnu aj online kniznicu medii, do ktorej by ktokolvek mohol pridavat nim vytvorene media z nasej aplikacie. Teda budeme potrebovat nejaky JS framework pre pracu s audiom, aby sa hudba dala prehravat, zastavit a pretacat. Musime spisat katalog poziadaviek a idealne pozriet ake technologie chceme pouzit pre online kniznicu.
 
@@ -22,7 +33,8 @@ _**pritomni:**_ vsetci
 
 _**od minula:**_
 ### Jakub
-* napisal som zadavatelovi ohladom otazok z minula, teda ako presne si aplikaciu predstavuje na zaklade nasich moznosti a odpoved som dal na github
+* napisal zadavatelovi ohladom otazok z minula, teda ako presne si aplikaciu predstavuje na zaklade nasich moznosti a odpoved som dal na github
+* spisal zapisnicu zo stretnuia a zoznam poziadaviek
 ### Andras
 * nasiel JS framework na pracu s audiom, napisal betu v ktorej sa da pozriet ako to funguje a uploadol na github
 ### Brano
